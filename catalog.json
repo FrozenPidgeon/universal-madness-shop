@@ -13,5 +13,21 @@
 			"size": 806705776,
 			"sha256": "ea6301acee06e29e56547cbcf3ad0407a7964dbd794e824c40819ceba71851b2"
 		}
-	]
+	],
+	"launcher": {
+		"version": "0.1.0",
+		"page": "https://github.com/FrozenPidgeon/universal-madness-launcher/releases",
+		"downloads": {
+			"macos": {
+				"url": "https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v0.1.0/UniversalMadnessLauncher-0.1.0-macos.zip",
+				"size": 71369696,
+				"sha256": "6abed811f8ff05b9f7d07aec6b059cb3dee4b1373cf08d62725fa4a2ddc3c0a5"
+			},
+			"windows": {
+				"url": "https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v0.1.0/UniversalMadnessLauncher-0.1.0-windows.zip",
+				"size": 50221711,
+				"sha256": "09ecfc8f8af633af64512330436b7e0dc86d43b28f2f26744e3cacc21c3d84dd"
+			}
+		}
+	}
 }
