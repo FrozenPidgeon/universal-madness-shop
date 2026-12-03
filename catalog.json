@@ -16,18 +16,33 @@
 		}
 	],
 	"launcher": {
-		"version": "0.1.8",
+		"version": "0.1.9",
 		"page": "https://github.com/FrozenPidgeon/universal-madness-launcher/releases",
 		"downloads": {
 			"macos": {
-				"url": "https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v0.1.8/UniversalMadnessLauncher-0.1.8-macos.zip",
-				"size": 76750588,
-				"sha256": "48dd48a331dc1d01e933b3dce51d34058ebd2840143e5fb4a7463cd53770e1a9"
+				"url": "https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v0.1.9/UniversalMadnessLauncher-0.1.9-macos.zip",
+				"size": 76787459,
+				"sha256": "40ffa8bc04c1722a5001804210adb512878e19bdbe6ea2475c522a5456ec6da3"
 			},
 			"windows": {
-				"url": "https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v0.1.8/UniversalMadnessLauncher-0.1.8-windows.zip",
-				"size": 54135651,
-				"sha256": "3cc84963ce2598890e7a2b7d58e3f623b7f283bdeebf125245ad4f68c8206499"
+				"url": "https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v0.1.9/UniversalMadnessLauncher-0.1.9-windows.zip",
+				"size": 54170851,
+				"sha256": "1990a8473f3793981e6a5529095645bbe486f955f729968c55ddaceeef267501"
+			},
+			"windows-arm64": {
+				"url": "https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v0.1.9/UniversalMadnessLauncher-0.1.9-windows-arm64.zip",
+				"size": 45193113,
+				"sha256": "f6b571fa54bb42184c2a94746021f437fc6b86d0555e7c63d0b7062c67ea5fd7"
+			},
+			"linux": {
+				"url": "https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v0.1.9/UniversalMadnessLauncher-0.1.9-linux.tar.gz",
+				"size": 44423231,
+				"sha256": "979c9721e11440dc87f389f223bbbd7db3aa1153fd1d3b8582eb807b292f162a"
+			},
+			"linux-arm64": {
+				"url": "https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v0.1.9/UniversalMadnessLauncher-0.1.9-linux-arm64.tar.gz",
+				"size": 43577277,
+				"sha256": "6cebaed8a464782831d0077a79900c6c3b558cfc8f59fd88215f712d22a5771c"
 			}
 		}
 	}
