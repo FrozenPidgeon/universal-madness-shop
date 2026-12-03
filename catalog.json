@@ -3,16 +3,16 @@
 		{
 			"id": "test_worldsh1",
 			"title": "Test_WorldSH1",
-			"version": "0.1.5",
-			"needs_launcher": "0.1.6",
+			"version": "0.1.6",
+			"needs_launcher": "0.1.8",
 			"hook": "You can't save them anymore.",
 			"description": "After the original game has been abandoned by its creator for years, you decided to step in once again in this desolate world. Familiar faces meet newcomers and destruction is all you can see. Can you survive the law of the sharpest axe?",
 			"areas": 9,
 			"characters": 52,
-			"playtime": "~3 hours",
-			"url": "https://github.com/FrozenPidgeon/universal-madness-shop/releases/download/test_worldsh1-v0.1.5/test_worldsh1-0.1.5.pck",
-			"size": 1248510716,
-			"sha256": "0322df160526df7dc84f28de681c0219a02b6f7ffd6a40bc578516226dbc4001"
+			"playtime": "~4 hours",
+			"url": "https://github.com/FrozenPidgeon/universal-madness-shop/releases/download/test_worldsh1-v0.1.6/test_worldsh1-0.1.6.pck",
+			"size": 1265856288,
+			"sha256": "a5f4cf6d37328c44fbe2a30118d8682cae04a171dc564375ca8569c7667ba85c"
 		}
 	],
 	"launcher": {
