@@ -16,33 +16,33 @@
 		}
 	],
 	"launcher": {
-		"version": "0.1.9",
+		"version": "0.2",
 		"page": "https://github.com/FrozenPidgeon/universal-madness-launcher/releases",
 		"downloads": {
 			"macos": {
-				"url": "https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v0.1.9/UniversalMadnessLauncher-0.1.9-macos.zip",
-				"size": 76787459,
-				"sha256": "40ffa8bc04c1722a5001804210adb512878e19bdbe6ea2475c522a5456ec6da3"
+				"url": "https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v0.2/UniversalMadnessLauncher-0.2-macos.zip",
+				"size": 76789681,
+				"sha256": "db0319775b294f58186f8fb54183656b2bd14b3de5652366e4e7ab7c8fcabc6b"
 			},
 			"windows": {
-				"url": "https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v0.1.9/UniversalMadnessLauncher-0.1.9-windows.zip",
-				"size": 54170851,
-				"sha256": "1990a8473f3793981e6a5529095645bbe486f955f729968c55ddaceeef267501"
+				"url": "https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v0.2/UniversalMadnessLauncher-0.2-windows.zip",
+				"size": 54174890,
+				"sha256": "54241bdaffa70922e636c06fb3eecca240078beebf5766d93b0276c1c6543bed"
 			},
 			"windows-arm64": {
-				"url": "https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v0.1.9/UniversalMadnessLauncher-0.1.9-windows-arm64.zip",
-				"size": 45193113,
-				"sha256": "f6b571fa54bb42184c2a94746021f437fc6b86d0555e7c63d0b7062c67ea5fd7"
+				"url": "https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v0.2/UniversalMadnessLauncher-0.2-windows-arm64.zip",
+				"size": 45195674,
+				"sha256": "c3317232bac2edb922bb45551653d35be7130b4fab210da361e3f2f98d9ab542"
 			},
 			"linux": {
-				"url": "https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v0.1.9/UniversalMadnessLauncher-0.1.9-linux.tar.gz",
-				"size": 44423231,
-				"sha256": "979c9721e11440dc87f389f223bbbd7db3aa1153fd1d3b8582eb807b292f162a"
+				"url": "https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v0.2/UniversalMadnessLauncher-0.2-linux.tar.gz",
+				"size": 44426616,
+				"sha256": "e84624884f71f9b217e72636c62402b2101cef1ccf39e132dd482c8bb65475cc"
 			},
 			"linux-arm64": {
-				"url": "https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v0.1.9/UniversalMadnessLauncher-0.1.9-linux-arm64.tar.gz",
-				"size": 43577277,
-				"sha256": "6cebaed8a464782831d0077a79900c6c3b558cfc8f59fd88215f712d22a5771c"
+				"url": "https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v0.2/UniversalMadnessLauncher-0.2-linux-arm64.tar.gz",
+				"size": 43579925,
+				"sha256": "1b2d08f5ef6647bbe74014ca9517db3c0218e21e26082d9b8892901dfe3e8985"
 			}
 		}
 	}
