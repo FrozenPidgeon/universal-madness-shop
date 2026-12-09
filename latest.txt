@@ -1,0 +1,6 @@
+# Universal Madness Launcher, newest version per system (read by the GameJolt getters). Written by the Cartridge Builder.
+macos	0.2.4	https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v0.2.4/UniversalMadnessLauncher-0.2.4-macos.zip	4ab7218004bd701a25619681f98a5b9ee5026ab7b64970a7ceec6c61e7d20e6f
+windows	0.2.4	https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v0.2.4/UniversalMadnessLauncher-0.2.4-windows.zip	e803726d7dfffc33e87613288249aa8b1ae25e9e7fb64983090e614bfdb6a5d0
+windows-arm64	0.2.4	https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v0.2.4/UniversalMadnessLauncher-0.2.4-windows-arm64.zip	747436540941c67466aa7af4386a740efcd837a6ceedad59cd3ef2006e7a58d2
+linux	0.2.4	https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v0.2.4/UniversalMadnessLauncher-0.2.4-linux.tar.gz	bdaa1f2871fc8a0c6df90e3502c9728f20a961eec11700cee97425f08ea9604e
+linux-arm64	0.2.4	https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v0.2.4/UniversalMadnessLauncher-0.2.4-linux-arm64.tar.gz	afc391dd889b5777b89bd117f378991031ddf07a414229fab29670eb7fce9232
