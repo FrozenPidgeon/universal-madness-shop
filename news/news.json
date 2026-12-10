@@ -33,6 +33,75 @@
 					"text": "This is a very ambitious project, as you all can see and have seen over the years. Our goal, and our promise, is to build the ultimate FNaF World experience: an archive and love letter celebrating every corner of the franchise and everyone who contributed to it, all brought together in the Adventure form we all know and love.\n\nMoving off our old engine changed everything. Our original Clickteam build couldn't handle even 50 characters in a single universe without the battle frame overloading, and my partner knows this better than I do. I watched Corpse pour thousands of hours into fighting an uphill battle against engine limits, and he came empty-handed after all that passion. Switching to AI-assisted coding was never about a compromise on our vision, it was a hail mary that let us build this entire launcher and SH1 in just *a month and a half*.\n\nTo every aspiring developer out there: if you have a vision, you can bring it to life. Programming barriers shouldn't stand between you and the stories you want to tell. That's also why we included a modding tab with a built-in script so you can create and share your own cartridges, too. \n\nDream big, start building, and show us what you've got, no matter how big or small your project may be. We can't wait to see what you create.\n\nSo once again... welcome to the fantastic world of Universal Madness!\n\nFrozenPidgeon"
 				}
 			]
+		},
+		{
+			"id": "p1796915953-0424",
+			"title": "Upcoming Cartridges!",
+			"kind": "update",
+			"date": "2026-12-10",
+			"pinned": false,
+			"cover": "",
+			"video": "",
+			"blocks": [
+				{
+					"type": "text",
+					"text": "Heeeeeere's your new update! And three things to cover!"
+				},
+				{
+					"type": "divider"
+				},
+				{
+					"type": "image",
+					"src": "img/fnia-newsletter-da00c9c4.png",
+					"caption": "",
+					"link": "",
+					"size": "full"
+				},
+				{
+					"type": "heading",
+					"text": "Five Nights in Anime: Reborn (by @SassyEX)"
+				},
+				{
+					"type": "text",
+					"text": "Our first cartridge after Test_WorldSH1 will be **Animikusu**! You can see some of the wonderful characters in the First devlog being modeled!\n\nAll the characters so far (except one, but it was my mistake!) have been modeled and the cartridge is actually playable! It's missing all the assets though, but it's the closest to release.\n\nThe game mechanic? SANITY. Make sure to keep an eye out for more devlogs like these!\n\nGAMES: FNiA Reborn, FNiA Reborn 2\nCHARACTERS SO FAR: 20\nAREAS: 5\nENEMIES + BOSSES: 20"
+				},
+				{
+					"type": "divider"
+				},
+				{
+					"type": "image",
+					"src": "img/f-s-r-newsletter-e6a93d25.png",
+					"caption": "",
+					"link": "",
+					"size": "full"
+				},
+				{
+					"type": "heading",
+					"text": "Security Breach: Fury's Rage"
+				},
+				{
+					"type": "text",
+					"text": "This one has a game system mapped out (too lengthy to explain here though!), but it's probably farthest from being done so far. It'll play a bit different than SH1 and will actually be the first cartridge with a price attached.\n\nYep, the Madness Tokens are more than just for showing off! This one will have a crisp *100 Token* price to get. But look at these designs already! It's gonna be worth it!\n\nGAMES: SB Fury's Rage\nCHARACTERS: 21\nAREAS: 5\nENEMIES + BOSSES: 20"
+				},
+				{
+					"type": "divider"
+				},
+				{
+					"type": "image",
+					"src": "img/f-tf-newsletter-7e0fafb5.png",
+					"caption": "",
+					"link": "",
+					"size": "full"
+				},
+				{
+					"type": "heading",
+					"text": "FNaF: The Flipside (by @ToasterDEV and @weirdoss7)"
+				},
+				{
+					"type": "text",
+					"text": "This actually sprung to life yesterday thanks to out beta tester proposing it to us (shoutout to ErikGaming1! This was an awesome proposal!). All characters for it have been modeled already and the cartridge has the enemies outlined and the areas mostly outlined too! This might come sooner than Fury's Rage, given the technicalities with the new system!\n\nDon't worry, we'll get to the made models as well, but for now we can enjoy these new wonderful rosters coming soon! Expect this soon after Animikusu!\n\nThe mechanic? SPELLING BEE. Wanna use a move? Type it out! That's how we did it in the olden days (don't worry, move names are short)!\n\nGAMES: FNaF The Flipside\nCHARACTERS: 10\nAREAS: 4\nENEMIES + BOSSES: 16"
+				}
+			]
 		}
 	]
 }
