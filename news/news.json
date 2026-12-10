@@ -1,0 +1,38 @@
+{
+	"format": 1,
+	"posts": [
+		{
+			"id": "p-welcome",
+			"title": "The First Devlog!",
+			"kind": "devlog",
+			"date": "2026-12-09",
+			"pinned": true,
+			"cover": "",
+			"video": "https://www.youtube.com/watch?v=Z_lF4sSnNtA",
+			"blocks": [
+				{
+					"type": "text",
+					"text": "Hello, my friends! I'm FrozenPidgeon, co-creator of this game and the voice behind all upcoming newsletters! Can you really believe this is ACTUALLY happening? There is so much to cover, and yet here we finally are: Universal Madness is out... sort of! Let's jump right in!"
+				},
+				{
+					"type": "divider"
+				},
+				{
+					"type": "heading",
+					"text": "Quick Recap"
+				},
+				{
+					"type": "text",
+					"text": "If you've been following the development of Universal Madness since the beginning, this probably isn't the result, or the release timeline, you expected! Honestly, I'd be confused too if I were in your shoes.\n\nTo sum it up, this new format brings three INCREDIBLE revolutions to the table:\n- **A NEW WAY TO PLAY**: A first-person dungeon crawler with an arcade feel! Where did the idea even come from? It started with roadblocks in map drawing, and look how far we've come instead. Download your first cartridge right now and see just how different things REALLY are. We hope you love this new direction as much as we do!\n- **CARTRIDGES!** That's right! We set up a full launcher with continuous updates included! Yes, I made a whole GitHub account for this, and it is so worth it. We can now drop new cartridges every few weeks (an insane update cycle!) and each one will introduce brand-new mechanics. Get ready!\n- **AI FOR CODING**: Aaaah, the most controversial one! To be completely clear: AI wasn't used for anything except coding the game. Every piece of wonderful art and modeling is made 100% by hand by my partner and friend, LivingCorpse7. Check out his channel, he's got tons of modeling videos there (like the one above!)."
+				},
+				{
+					"type": "divider"
+				},
+				{
+					"type": "text",
+					"text": "This is a very ambitious project, as you all can see and have seen over the years. Our goal, and our promise, is to build the ultimate FNaF World experience: an archive and love letter celebrating every corner of the franchise and everyone who contributed to it, all brought together in the Adventure form we all know and love.\n\nMoving off our old engine changed everything. Our original Clickteam build couldn't handle even 50 characters in a single universe without the battle frame overloading, and my partner knows this better than I do. I watched Corpse pour thousands of hours into fighting an uphill battle against engine limits, and he came empty-handed after all that passion. Switching to AI-assisted coding was never about a compromise on our vision, it was a hail mary that let us build this entire launcher and SH1 in just *a month and a half*.\n\nTo every aspiring developer out there: if you have a vision, you can bring it to life. Programming barriers shouldn't stand between you and the stories you want to tell. That's also why we included a modding tab with a built-in script so you can create and share your own cartridges, too. \n\nDream big, start building, and show us what you've got, no matter how big or small your project may be. We can't wait to see what you create.\n\nSo once again... welcome to the fantastic world of Universal Madness!\n\nFrozenPidgeon"
+				}
+			]
+		}
+	]
+}
