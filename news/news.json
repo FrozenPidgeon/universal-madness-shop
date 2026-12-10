@@ -55,7 +55,9 @@
 					"src": "img/fnia-newsletter-da00c9c4.png",
 					"caption": "",
 					"link": "",
-					"size": "full"
+					"size": "full",
+					"video": "https://youtu.be/Z_lF4sSnNtA?si=dqgVKPP688BE7tub",
+					"video_label": ""
 				},
 				{
 					"type": "heading",
@@ -73,7 +75,9 @@
 					"src": "img/f-s-r-newsletter-e6a93d25.png",
 					"caption": "",
 					"link": "",
-					"size": "full"
+					"size": "full",
+					"video": "https://youtu.be/Z_lF4sSnNtA?si=dqgVKPP688BE7tub",
+					"video_label": ""
 				},
 				{
 					"type": "heading",
@@ -91,7 +95,9 @@
 					"src": "img/f-tf-newsletter-7e0fafb5.png",
 					"caption": "",
 					"link": "",
-					"size": "full"
+					"size": "full",
+					"video": "",
+					"video_label": ""
 				},
 				{
 					"type": "heading",
