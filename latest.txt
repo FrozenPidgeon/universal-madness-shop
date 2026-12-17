@@ -1,6 +1,6 @@
 # Universal Madness Launcher, newest version per system (read by the GameJolt getters). Written by the Cartridge Builder.
-macos	1.0	https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v1.0/UniversalMadnessLauncher-1.0-macos.zip	1de06adf5a6edb7e37b704e8fb9a4847907474170a7b5516f27986f5e3a23638
-windows	1.0	https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v1.0/UniversalMadnessLauncher-1.0-windows.zip	737cec0576705ea2c3f345ac60627c96c91228445db13613c625fb3b72fff712
-windows-arm64	1.0	https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v1.0/UniversalMadnessLauncher-1.0-windows-arm64.zip	ea7de392de29ad92d5fa1507dddaeaa39b6828aac5b8d174236da0db2b836605
-linux	1.0	https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v1.0/UniversalMadnessLauncher-1.0-linux.tar.gz	5d0b4dfeb2e6b5031c9ab73d23167631618efeb5e12abb3ed505dae0f5eb07ff
-linux-arm64	1.0	https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v1.0/UniversalMadnessLauncher-1.0-linux-arm64.tar.gz	83501842a650ed464e92e34ec68a8064137156aa9daa58ec37b86d130dce4b59
+macos	1.1	https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v1.1/UniversalMadnessLauncher-1.1-macos.zip	e47046bd73c82d291236db0af9b1a283e07ee50f83d96dd869d4d082271d1a98
+windows	1.1	https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v1.1/UniversalMadnessLauncher-1.1-windows.zip	680aa5b3db98b49fcb2175ab6bc7fc03b655777da3c2fd0cfc945ccc3d20ac97
+windows-arm64	1.1	https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v1.1/UniversalMadnessLauncher-1.1-windows-arm64.zip	122ed3976f86e530e5bcf646695abf4173fd51f64bb7a9eb46cc7758f83b73ed
+linux	1.1	https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v1.1/UniversalMadnessLauncher-1.1-linux.tar.gz	3aa241bfe07b52c4a65d38c893cddc3d62858bd4be19cc4e860eb19d440818db
+linux-arm64	1.1	https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v1.1/UniversalMadnessLauncher-1.1-linux-arm64.tar.gz	68c246a799120a8e2e512143f39510d2dcacc3691cab8e291767c3c5ab88c5bf

@@ -3,46 +3,46 @@
 		{
 			"id": "test_worldsh1",
 			"title": "Test_WorldSH1",
-			"version": "0.4",
-			"needs_launcher": "1.0",
+			"version": "1.0",
+			"needs_launcher": "1.1",
 			"hook": "You can't save them anymore.",
 			"description": "After the original game has been abandoned by its creator for years, you decided to step in once again in this desolate world. Familiar faces meet newcomers and destruction is all you can see. Can you survive the law of the sharpest axe?",
 			"areas": 9,
 			"characters": 52,
 			"playtime": "~4 hours",
-			"url": "https://github.com/FrozenPidgeon/universal-madness-shop/releases/download/test_worldsh1-v0.4/test_worldsh1-0.4.pck",
-			"size": 1358712036,
-			"sha256": "79c90474368e2bad5afa9e4ed12c0a384a05cc28f78c3959a98e7491a54b0a98"
+			"url": "https://github.com/FrozenPidgeon/universal-madness-shop/releases/download/test_worldsh1-v1.0/test_worldsh1-1.0.pck",
+			"size": 1539728728,
+			"sha256": "0eb94e70ebcc29be00905b0f5b4430ff6f3bfbe0dd8c5a65ba4f5e46a6af5c5e"
 		}
 	],
 	"launcher": {
-		"version": "1.0",
+		"version": "1.1",
 		"page": "https://github.com/FrozenPidgeon/universal-madness-launcher/releases",
 		"downloads": {
 			"macos": {
-				"url": "https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v1.0/UniversalMadnessLauncher-1.0-macos.zip",
-				"size": 77492076,
-				"sha256": "1de06adf5a6edb7e37b704e8fb9a4847907474170a7b5516f27986f5e3a23638"
+				"url": "https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v1.1/UniversalMadnessLauncher-1.1-macos.zip",
+				"size": 77913115,
+				"sha256": "e47046bd73c82d291236db0af9b1a283e07ee50f83d96dd869d4d082271d1a98"
 			},
 			"windows": {
-				"url": "https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v1.0/UniversalMadnessLauncher-1.0-windows.zip",
-				"size": 54874982,
-				"sha256": "737cec0576705ea2c3f345ac60627c96c91228445db13613c625fb3b72fff712"
+				"url": "https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v1.1/UniversalMadnessLauncher-1.1-windows.zip",
+				"size": 55297765,
+				"sha256": "680aa5b3db98b49fcb2175ab6bc7fc03b655777da3c2fd0cfc945ccc3d20ac97"
 			},
 			"windows-arm64": {
-				"url": "https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v1.0/UniversalMadnessLauncher-1.0-windows-arm64.zip",
-				"size": 45897774,
-				"sha256": "ea7de392de29ad92d5fa1507dddaeaa39b6828aac5b8d174236da0db2b836605"
+				"url": "https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v1.1/UniversalMadnessLauncher-1.1-windows-arm64.zip",
+				"size": 46317551,
+				"sha256": "122ed3976f86e530e5bcf646695abf4173fd51f64bb7a9eb46cc7758f83b73ed"
 			},
 			"linux": {
-				"url": "https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v1.0/UniversalMadnessLauncher-1.0-linux.tar.gz",
-				"size": 45127460,
-				"sha256": "5d0b4dfeb2e6b5031c9ab73d23167631618efeb5e12abb3ed505dae0f5eb07ff"
+				"url": "https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v1.1/UniversalMadnessLauncher-1.1-linux.tar.gz",
+				"size": 45549174,
+				"sha256": "3aa241bfe07b52c4a65d38c893cddc3d62858bd4be19cc4e860eb19d440818db"
 			},
 			"linux-arm64": {
-				"url": "https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v1.0/UniversalMadnessLauncher-1.0-linux-arm64.tar.gz",
-				"size": 44281396,
-				"sha256": "83501842a650ed464e92e34ec68a8064137156aa9daa58ec37b86d130dce4b59"
+				"url": "https://github.com/FrozenPidgeon/universal-madness-launcher/releases/download/launcher-v1.1/UniversalMadnessLauncher-1.1-linux-arm64.tar.gz",
+				"size": 44701039,
+				"sha256": "68c246a799120a8e2e512143f39510d2dcacc3691cab8e291767c3c5ab88c5bf"
 			}
 		}
 	}
